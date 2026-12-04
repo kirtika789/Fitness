@@ -81,7 +81,7 @@ git clone https://github.com/kirtika789/Fitness.git
 2. Navigate to the project folder:
 
 ```bash
-cd Fitness/fitness/fitness
+cd Fitness/fitness
 ```
 
 3. Open the folder in Visual Studio Code.
